@@ -25,7 +25,7 @@ Now we can ask Magnet to put all these pieces together.
 
 Sample application located in this repo implements exactly the logic described above. You can build, run and debug it. The fun part is, that now you can remove any of the implementation modules from the build by simply commenting out respective `implementation` dependency inside the `build.gradle` file of the `sample-app` module. Just rerun the app and commented out page will disappear. Have fun and happy coding!
 
-[1]: ../blob/updating-readme/documentation/images/why-diagram.png?raw=true
-[2]: ../blob/updating-readme/documentation/images/how-diagram.png?raw=true
+[1]: ../blob/master/documentation/images/why-diagram.png?raw=true
+[2]: ../blob/master/documentation/images/how-diagram.png?raw=true
 [3]: https://en.wikipedia.org/wiki/Dependency_inversion_principle
 [4]: https://en.wikipedia.org/wiki/SOLID_(object-oriented_design)
