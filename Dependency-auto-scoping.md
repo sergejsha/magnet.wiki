@@ -1,4 +1,4 @@
-This article explains how Magnet binds instances in hierarchical scopes.
+This article explains how to create hierarchical scopes and how Magnet creates and binds instances into those scopes.
 
 1. Create the root scope for your objects inside of you `Application`. Created scope has same lifespan as your application.
 
