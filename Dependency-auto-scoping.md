@@ -3,7 +3,7 @@ This article explains how to create hierarchical scopes and how Magnet creates a
 1. Create the root scope for your objects inside of you `Application`. Created scope has same lifespan as your application.
 
 ```kotlin
-val appScope = Magnet.createScope()
+val appScope = Magnet.createRootScope()
 ```
 
 2. Inside of your `Activity` create another scope with a shorter lifespan, corresponding to the lifespan of your activity. Lets create and initialize it with an instance of `Resources` which will reside inside this scope.
@@ -43,20 +43,20 @@ fragmentScope ()
 FragmentPresenter -> ItemRepository -> ItemDataSource -> Resources
 ```
 
-First we need to declare them using `@Implementation` annotation.
+First we need to declare them using `@Instance` annotation.
 
 ```kotlin
-@Implementation(type = FragmentPresenter::class, scoping = Scoping.DIRECT)
+@Instance(type = FragmentPresenter::class, scoping = Scoping.DIRECT)
 class FragmentPresenter(
     private val itemRepository: ItemRepository
 )
 
-@Implementation(type = ItemRepository::class)
+@Instance(type = ItemRepository::class)
 class ItemRepository(
     private val dataSource: ItemsDataSource
 )
 
-@Implementation(type = ItemDataSource::class)
+@Instance(type = ItemDataSource::class)
 class ItemDataSource(
     private val resources: Resources
 )
