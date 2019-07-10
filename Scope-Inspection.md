@@ -2,6 +2,8 @@
 
 Magnet comes with a `magnetx-app-stetho-scope` (stetho-scope for short) extension capable of dumping current scope tree starting from the root scope. This gives developers a good overview over how magnet allocates instances. It is implemented as a [Stetho dumpapp plugin](https://github.com/facebook/stetho) and thus can be used via command line interface.
 
+Scope dumping in available starting from `3.3-rc4`.
+
 ## Configuring
 
 If you already use `magnetx-app` extension you can activate stetho-scope for debug builds by adding following dependencies to your `app/build.gradle`:
