@@ -4,7 +4,7 @@ Scope dumping in available starting from `3.3-rc4`.
 
 ## Configuring
 
-If you already use `magnetx-app` extension you can activate stetho-scope for debug builds by adding following dependencies to your `app/build.gradle`:
+If you already use `magnetx-app` extension you can activate stetho-scope in debug builds by adding following dependencies to your `app/build.gradle`:
 
 ```groovy
 dependencies {
